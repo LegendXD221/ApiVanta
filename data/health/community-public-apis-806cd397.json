@@ -1,11 +1,5 @@
 [
   {
-    "checked_at": "2026-11-24T01:26:32.570Z",
-    "status": "online",
-    "http_status": 200,
-    "response_ms": 368
-  },
-  {
     "checked_at": "2026-11-24T11:26:54.551Z",
     "status": "online",
     "http_status": 200,
@@ -178,5 +172,11 @@
     "status": "online",
     "http_status": 200,
     "response_ms": 422
+  },
+  {
+    "checked_at": "2026-12-12T11:13:29.949Z",
+    "status": "online",
+    "http_status": 200,
+    "response_ms": 247
   }
 ]
