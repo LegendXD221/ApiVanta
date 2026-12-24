@@ -154,5 +154,11 @@
     "status": "online",
     "http_status": 200,
     "response_ms": 718
+  },
+  {
+    "checked_at": "2026-12-24T00:37:38.239Z",
+    "status": "offline",
+    "http_status": 403,
+    "response_ms": 835
   }
 ]
