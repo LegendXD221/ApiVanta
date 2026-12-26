@@ -88,5 +88,11 @@
     "status": "online",
     "http_status": 200,
     "response_ms": 810
+  },
+  {
+    "checked_at": "2026-12-26T14:55:34.557Z",
+    "status": "offline",
+    "http_status": 0,
+    "response_ms": 329
   }
 ]
